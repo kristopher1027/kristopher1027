@@ -181,7 +181,7 @@ I'm focusing on:
       <br>
     <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/christopher-okoh-391933430/">linkedin.com/in/christopher-okoh</a><br>
     <strong>GitHub:</strong> <a href="https://github.com/kristopher1027">@kristopher1027</a><br>
-    <!-- <strong>Portfolio:</strong> <a href="https://kristopher1027.github.io/kristopher1027/">@kristopher1027</a>  -->
+    <strong>Portfolio:</strong> <a href="https://kristopher1027.github.io/kristopher1027/">@kristopher1027</a> 
   </p>
 </div>
 
