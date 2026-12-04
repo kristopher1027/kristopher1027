@@ -2,7 +2,7 @@
 
 # Christopher Okoh
 
-### Full-Stack Developer | Aspiring AI Engineer
+### Backend Developer | AI Engineering Enthusiast 
 
 Building practical web applications, backend services, and AI-enabled tools.
 
