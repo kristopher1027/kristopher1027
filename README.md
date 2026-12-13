@@ -1,15 +1,16 @@
 <div align="center">
 
   <a href="https://github.com/kristopher1027">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&height=100&lines=Hi+%F0%9F%91%8B+I'm+Christopher+Okoh;Backend+Developer+%7C+AI+Engineering+Enthusiast;Building+Scalable+Systems+%F0%9F%9A%80"
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&height=100&lines=Hi+%F0%9F%91%8B+I'm+Christopher+Okoh;Backend+Developer+%7C+AI+Engineering+Enthusiast;Building+Scalable+Systems+%F0%9F%9A%80"
     alt="Typing SVG" />
   </a>
 
 </div>
 
-
+<div align="center">
+  <p>
 Building practical web applications, backend services, and AI-enabled tools.
-
+</p>
 <p>
   <a href="https://www.linkedin.com/in/christopher-okoh-391933430/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:xtopher1027@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
