@@ -5,7 +5,7 @@
 ### Backend Developer | AI Engineering Enthusiast 
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+Christopher+Okoh;Backend+Software+Developer;Building+Scalable+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+Christopher+Okoh;Backend+Software+Developer+|+AI+Engineering+Enthusiast;Building+Scalable+Systems" alt="Typing SVG" />
 </div>
 
 Building practical web applications, backend services, and AI-enabled tools.
