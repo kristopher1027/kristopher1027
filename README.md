@@ -64,14 +64,6 @@ I am continuing to strengthen my proficiency in these technologies through imple
 - Docker, CI/CD, and deployment workflows
 - Practical AI integration and retrieval techniques
 
-## GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kristopher1027&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kristopher1027&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages">
-</div>
-
-
 ## 📊 GitHub Activity
  <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kristopher1027&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5FF&icon_color=00E5FF&text_color=8b949e" height="170" alt="GitHub Stats"/>
